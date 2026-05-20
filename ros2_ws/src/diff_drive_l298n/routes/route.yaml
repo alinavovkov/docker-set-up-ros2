@@ -1,0 +1,31 @@
+loop: false
+
+route:
+
+  - name: forward_1
+    mode: time
+    duration: 4.0
+    linear:  [0.1, 0.0, 0.0]
+    angular: [0.0, 0.0, 0.0]
+
+  - name: left_turn_1
+    mode: once
+    linear:  [-0.09, 0.0, 0.0]
+    angular: [0.0, 0.0, -0.19]
+
+  - name: forward_2
+    mode: time
+    duration: 1.5
+    linear:  [0.08, 0.0, 0.0]
+    angular: [0.0, 0.0, -0.05]
+
+  - name: left_turn_2
+    mode: once
+    linear:  [-0.09, 0.0, 0.0]
+    angular: [0.0, 0.0, -0.19]
+
+  - name: finish
+    mode: time
+    duration: 2.0
+    linear:  [0.1, 0.0, 0.0]
+    angular: [0.0, 0.0, 0.0]
